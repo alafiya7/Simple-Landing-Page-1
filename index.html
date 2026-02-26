@@ -1,0 +1,159 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Terra Nova | Premium Gear</title>
+
+    <link
+      href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&family=Zilla+Slab:wght@500;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+    <link rel="stylesheet" href="style.css">
+  </head>
+  <body>
+    <nav>
+      <div class="logo">TERRA NOVA.</div>
+      <div class="nav-links">
+        <span>Collection</span>
+        <span>About</span>
+        <span style="font-size: 1.2rem"
+          ><i class="fa-solid fa-bag-shopping"></i
+        ></span>
+      </div>
+    </nav>
+
+    <div class="page-container">
+      <section id="landing-page">
+        <div class="hero-section">
+          <div class="hero-text">
+            <h1>
+              Built for the <br /><span style="color: var(--primary)"
+                >Wilderness.</span
+              >
+            </h1>
+            <p>
+              Handcrafted adventure gear that balances rugged durability with
+              modern aesthetics. Your journey starts here.
+            </p>
+            <button class="cta-btn" onclick="showPage('detail-page')">
+              View Details
+            </button>
+          </div>
+
+          <div class="product-card" onclick="showPage('detail-page')">
+            <img
+              src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?auto=format&fit=crop&w=800&q=80"
+              alt="Product"
+            />
+            <div class="card-info">
+              <h3>Vanguard Series 01</h3>
+              <p style="color: var(--primary); font-weight: 700">$149.00</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="detail-page">
+        <button class="back-btn" onclick="showPage('landing-page')">
+          <i class="fa-solid fa-arrow-left"></i> Back to Collection
+        </button>
+
+        <div class="detail-grid">
+          <div class="detail-img">
+            <img
+              src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?auto=format&fit=crop&w=800&q=80"
+              alt="Product Zoom"
+            />
+          </div>
+          <div class="detail-content">
+            <h2
+              style="
+                font-family: &quot;Zilla Slab&quot;, serif;
+                font-size: 3rem;
+                margin-bottom: 10px;
+              "
+            >
+              Vanguard Series 01
+            </h2>
+            <div style="color: #f1c40f; margin-bottom: 20px">
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star-half-stroke"></i>
+              <span
+                style="color: var(--gray); font-size: 0.9rem; margin-left: 10px"
+                >(4.8/5 from 120 reviews)</span
+              >
+            </div>
+            <p
+              style="
+                font-size: 1.1rem;
+                color: var(--text-muted);
+                margin-bottom: 2rem;
+              "
+            >
+              This isn't just a watch; it's a tool for the curious. Featuring a
+              scratch-resistant sapphire crystal lens and a waterproof casing
+              tested in the toughest environments.
+            </p>
+
+            <ul style="list-style: none; margin-bottom: 2.5rem">
+              <li style="margin-bottom: 10px">
+                <i
+                  class="fa-solid fa-check"
+                  style="color: var(--primary); margin-right: 10px"
+                ></i>
+                2-Year Global Warranty
+              </li>
+              <li style="margin-bottom: 10px">
+                <i
+                  class="fa-solid fa-check"
+                  style="color: var(--primary); margin-right: 10px"
+                ></i>
+                Premium Leather Strap
+              </li>
+              <li style="margin-bottom: 10px">
+                <i
+                  class="fa-solid fa-check"
+                  style="color: var(--primary); margin-right: 10px"
+                ></i>
+                Night-glow markers
+              </li>
+            </ul>
+
+            <button class="cta-btn">Add to Cart — $149</button>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <footer>
+      <p>
+        &copy; Made with ❤️ Alafiya!
+      </p>
+    </footer>
+
+    <script>
+      // Human-like simple logic for page switching
+      function showPage(pageId) {
+        // Hide all pages
+        document.getElementById("landing-page").style.display = "none";
+        document.getElementById("detail-page").style.display = "none";
+
+        // Show the selected page
+        const activePage = document.getElementById(pageId);
+        activePage.style.display = "block";
+
+        // Scroll to top
+        window.scrollTo(0, 0);
+      }
+    </script>
+  </body>
+</html>
